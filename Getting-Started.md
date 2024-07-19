@@ -40,7 +40,7 @@ _The command installs required modules for ATOmatic to work._
 ## Opening & Closing ATOmatic
 ### Opening ATOmatic
 1. Open the ATOmatic folder inside the dedicated SCR-ATOmatic directory
-2. *Run _main.py_*
+2. Run _main.py_*
 
 ### Closing ATOmatic
 To shutdown ATOmatic, you just close the window that popped up when you started ATOmatic.
