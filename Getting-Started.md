@@ -45,10 +45,15 @@ _The command installs required modules for ATOmatic to work._
 ### Closing ATOmatic
 To shutdown ATOmatic, you just close the window that popped up when you started ATOmatic.
 
-
 ***
+## Extras
+### Executing Alternatives
 *You can run it by double clicking it or running it through the command:
 ```
 python FILE_NAME.py
 ```
 _Keep in mind to open the command prompt in the directory where your file is located to run_
+### Can't find the 1920 x 1080 res?
+To change the resolution of your screen or add more variations, you can use the Custom Resolution Utility ([CRU](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU)) by ToastyX
+> [!IMPORTANT]
+> I will not provide support if you want to use the CRU, the internet exists for some reason
