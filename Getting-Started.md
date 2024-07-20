@@ -45,6 +45,11 @@ _The command installs required modules for ATOmatic to work._
 ### Closing ATOmatic
 To shutdown ATOmatic, you just close the window that popped up when you started ATOmatic.
 
+## Uninstalling ATOmatic
+Go to "Apps & features" by searching it in Windows
+Search for "Python" and uninstall it by clicking on it and clicking on the uninstall button
+Search for "Tesseract" and uninstall it by clicking on it and clicking on the uninstall button
+Delete the dedicated SCR-ATOmatic folder
 ***
 ## Extras
 ### Executing Alternatives
