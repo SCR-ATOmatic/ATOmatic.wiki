@@ -15,7 +15,7 @@
 7. Under `Assets` click `Installer.py`
 8. Place the file in a dedicated directory
 9. Run the Installer _Installer.py_ and follow the instrucions*
-10. After the installer finished, create a new folder called **`Tesseract-OCR`** in the new directory
+10. After the installer finished, create a new folder called **`Tesseract`** in the new directory
 
 ### Tesseract
 11. Navigate to https://github.com/UB-Mannheim/tesseract/releases/latest
