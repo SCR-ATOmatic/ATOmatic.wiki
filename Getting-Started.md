@@ -6,6 +6,12 @@
 * SCR in English language
 
 ## Installation
+### Python
+1. Navigate to https://python.org/downloads and click `Download Python 3.12.4`
+2. Open the downloaded file
+3. Check `Add Python 3.12 to PATH`
+4. Click `Install Now`
+
 ### Python Modules/Libraries
 1. Hit `Win + R`
 2. Type `cmd` in there and hit OK
@@ -17,16 +23,12 @@ _The command installs required modules for ATOmatic to work._
 
 4. After the installing progress finishes, close the command prompt
 
-### Installing ATOmatic
-1. Navigate to https://python.org/downloads and click `Download Python 3.12.4`
-2. Open the downloaded file
-3. Check `Add Python 3.12 to PATH`
-4. Click `Install Now`
-5. Navigate to https://github.com/SCR-ATOmatic/ATOmatic-Installer/releases
-6. Scroll down a little bit
-7. Under `Assets` click `Installer.py`
-8. Place the file in a dedicated directory
-9. Run the Installer _Installer.py_ and follow the instrucions*
+### ATOmatic
+1. Navigate to https://github.com/SCR-ATOmatic/ATOmatic-Installer/releases
+2. Scroll down a little bit
+3. Under `Assets` click `Installer.py`
+4. Place the file in a dedicated directory
+5. Run the Installer _Installer.py_ and follow the instrucions*
 
 ### Tesseract
 1. Navigate to https://github.com/UB-Mannheim/tesseract/releases/latest
