@@ -15,12 +15,11 @@
 7. Under `Assets` click `Installer.py`
 8. Place the file in a dedicated directory
 9. Run the Installer _Installer.py_ and follow the instrucions*
-10. After the installer finished, create a new folder called **`Tesseract`** in the new directory
 
 ### Tesseract
-11. Navigate to https://github.com/UB-Mannheim/tesseract/releases/latest
-12. Download the setup file
-12. Go through the installer as instructed, but change the `Destination Folder` to the folder you created in step 10 (mine is `Desktop > SCR-ATOmatic > ATOmatic > Tesseract`)
+10. Navigate to https://github.com/UB-Mannheim/tesseract/releases/latest
+11. Download the setup file
+12. Go through the installer as instructed and leave the `Destination Folder` as default (`C:\Users\YOUR_USERNAME\AppData\Local\Programs\Tesseract-OCR`)
 
 ### Python Modules/Libraries
 13. Hit `Win + R`
