@@ -5,7 +5,19 @@
 * Large GUI in SCR
 * SCR in English language
 
-## Installing ATOmatic
+## Installation
+### Python Modules/Libraries
+1. Hit `Win + R`
+2. Type `cmd` in there and hit OK
+3. Paste the following into the command prompt
+```
+pip install -r https://raw.githubusercontent.com/SCR-ATOmatic/ATOmatic-Installer/main/requirements.txt
+```
+_The command installs required modules for ATOmatic to work._
+
+4. After the installing progress finishes, close the command prompt
+
+### Installing ATOmatic
 1. Navigate to https://python.org/downloads and click `Download Python 3.12.4`
 2. Open the downloaded file
 3. Check `Add Python 3.12 to PATH`
@@ -17,19 +29,9 @@
 9. Run the Installer _Installer.py_ and follow the instrucions*
 
 ### Tesseract
-10. Navigate to https://github.com/UB-Mannheim/tesseract/releases/latest
-11. Download the setup file
-12. Go through the installer as instructed and leave the `Destination Folder` as default (`C:\Users\YOUR_USERNAME\AppData\Local\Programs\Tesseract-OCR`)
-
-### Python Modules/Libraries
-13. Hit `Win + R`
-14. Type `cmd` in there and hit OK
-15. Paste the following into the command prompt
-```
-pip install -r https://raw.githubusercontent.com/SCR-ATOmatic/ATOmatic-Installer/main/requirements.txt
-```
-_The command installs required modules for ATOmatic to work._
-16. After the installing progress finishes, close the command prompt
+1. Navigate to https://github.com/UB-Mannheim/tesseract/releases/latest
+2. Download the setup file
+3. Go through the installer as instructed and leave the `Destination Folder` as default (`C:\Users\YOUR_USERNAME\AppData\Local\Programs\Tesseract-OCR`)
 
 ## Updating ATOmatic
 ### Updating from any version
@@ -45,10 +47,10 @@ _The command installs required modules for ATOmatic to work._
 To shutdown ATOmatic, you just close the window that popped up when you started ATOmatic.
 
 ## Uninstalling ATOmatic
-Go to "Apps & features" by searching it in Windows
-Search for "Python" and uninstall it by clicking on it and clicking on the uninstall button
-Search for "Tesseract" and uninstall it by clicking on it and clicking on the uninstall button
-Delete the dedicated SCR-ATOmatic folder
+1. Go to "Apps & features" by searching it in Windows
+2. Search for "Python" and uninstall it by clicking on it and clicking on the uninstall button
+3. Search for "Tesseract" and uninstall it by clicking on it and clicking on the uninstall button
+4. Delete the dedicated SCR-ATOmatic folder
 ***
 ## Extras
 ### Executing Alternatives
